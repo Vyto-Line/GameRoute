@@ -501,7 +501,7 @@ internal fun MainActivity.renderSettings() {
         }, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         heading("Earlier builds")
         History.builds.filter { (it.first.substringBefore('.').toIntOrNull() ?: 0) < 100 }.forEach { line(it.first, it.second, it.third) }
-        prefs().edit().putBoolean("seenWhatsNew115", true).apply()
+        prefs().edit().putBoolean("seenWhatsNew116", true).apply()
         sheetHost.addView(ScrollView(this).apply { addView(body) }, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         body.post { (body.parent as? View)?.let { sv -> if (body.height > maxH) { sv.layoutParams.height = maxH; sv.requestLayout() } } }
         return
@@ -563,7 +563,7 @@ internal fun MainActivity.settingsRowsFor(page: String): List<View> {
             settingRow("Reset what's been seen", "Welcome screens, What's new, this level's celebration · the app reopens") {
                 // your current level celebrates again; the app reopens on the welcome screens
                 prefs().edit().putInt("levelCelebrated", (Explorer.level - 1).coerceAtLeast(1))
-                    .remove("seenWhatsNew115").remove("welcomeDone").commit()
+                    .remove("seenWhatsNew116").remove("welcomeDone").commit()
                 Toast.makeText(this, L.t("Reset"), Toast.LENGTH_SHORT).show()
                 closeSheet(); recreate()
             },
@@ -690,7 +690,7 @@ internal fun MainActivity.settingsRowsFor(page: String): List<View> {
             settingRow("Star ratings & reviews", if (Reviews.enabled) "Google key set" else "Off: Reviews opens Google Maps") { chooseGoogleKey() },
             settingRow("Show the welcome screens again", null) { closeSheet(); showWelcome() },
             switchRow("Classic voice timing (exact distances)", Voice.classic) { Voice.classic = it },
-            settingRow(L.t("What's new") + if (!prefs().getBoolean("seenWhatsNew115", false)) "  · " + L.t("NEW") else "", L.t("Version ") + BuildConfig.VERSION_NAME.removePrefix("build-")) { settingsPage = "whatsnew"; refreshChrome() },
+            settingRow(L.t("What's new") + if (!prefs().getBoolean("seenWhatsNew116", false)) "  · " + L.t("NEW") else "", L.t("Version ") + BuildConfig.VERSION_NAME.removePrefix("build-")) { settingsPage = "whatsnew"; refreshChrome() },
         )
     }
 }

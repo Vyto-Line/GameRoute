@@ -6,6 +6,8 @@ package gr.gamemap
  */
 object History {
     val builds: List<Triple<String, String, String>> = listOf(
+        Triple("116", "Smoother driving (much less work each frame); the arrow follows city corners again instead of sliding sideways; car buttons stay in one tidy column on short screens; Greek in one friendly voice everywhere, spoken directions too",
+            "Πιο ομαλή οδήγηση (πολύ λιγότερη δουλειά σε κάθε καρέ)· το βέλος ακολουθεί ξανά τις γωνίες στην πόλη αντί να γλιστράει στο πλάι· τα κουμπιά στο αυτοκίνητο μένουν σε μία τακτοποιημένη στήλη σε μικρές οθόνες· τα ελληνικά σε ένα φιλικό ύφος παντού, και στις φωνητικές οδηγίες"),
         Triple("115", "Pharmacies on duty all over Greece, with closing times; two new styles, Tokyo Night and Watercolour, with their own fonts and panels; new finish flags and level-ups; a see-through arrow; a new car menu in your style; better address search; car screens tidier on small displays; steadier arrival times",
             "Εφημερεύοντα φαρμακεία σε όλη την Ελλάδα, με ώρα κλεισίματος· δύο νέα στυλ, Tokyo Night και Watercolour, με δικές τους γραμματοσειρές και πάνελ· νέες σημαίες τερματισμού και level-ups· διάφανο βέλος· νέο μενού στο αυτοκίνητο στα χρώματα του στυλ· καλύτερη αναζήτηση διευθύνσεων· πιο τακτοποιημένες οθόνες αυτοκινήτου σε μικρές οθόνες· πιο σταθερές ώρες άφιξης"),
         Triple("113", "Steadier GPS and arrow, faster rerouting, a clear convoy flow with a race board, the car's own panels and a closer car view, traffic lines on the roads, steady street names, a sliding Saved & recent bar, a location-off card, better battery",
