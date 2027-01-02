@@ -1,0 +1,20 @@
+{
+ "GR": {
+  "updated": "2026-12-28",
+  "speed": 421,
+  "redlight": 6,
+  "average": 0
+ },
+ "CY": {
+  "updated": "2026-12-28",
+  "speed": 229,
+  "redlight": 6,
+  "average": 0
+ },
+ "BG": {
+  "updated": "2026-12-28",
+  "speed": 83,
+  "redlight": 0,
+  "average": 0
+ }
+}
